@@ -220,10 +220,10 @@ button { font: inherit; }
 .hero-visual::before {
   content: "";
   position: absolute;
-  top: 36px;
-  right: -26px;
+  top: 24px;
+  right: -24px;
   width: 100%;
-  height: calc(100% - 58px);
+  height: calc(100% - 24px);
   background: var(--blue);
 }
 
